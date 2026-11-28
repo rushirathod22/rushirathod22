@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rushi!
+# 👋 Hi, I'm Rushi !
 
 🎓 Computer Science student specializing in Artificial Intelligence at VIT Pune
 
